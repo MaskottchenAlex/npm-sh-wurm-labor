@@ -21,12 +21,6 @@ Das Installationsskript liest nur /tmp/labor/token.txt. Es akzeptiert ausschlie�
 
 Docker Desktop muss laufen.
 
-Im bisherigen v3-Projektordner zuerst die alte Demo beenden:
-
-~~~bash
-bash lab.sh stopp
-~~~
-
 Die ZIP in einen eigenen Ordner entpacken. Liegt dieser im Downloadordner:
 
 ~~~bash
@@ -40,8 +34,6 @@ Die Basisimages sind bereits vorhanden, wenn die bisherige Demo funktioniert hat
 
 - node-24.22.1-alpine3.23-arm64.tar
 - verdaccio-7.0.2-arm64.tar
-
-Der neue Compose-Projektname lautet npm-sh-wurm-v4. Version 3 kann unver채ndert aufbewahrt werden.
 
 ## Ablauf
 
@@ -220,10 +212,3 @@ Wichtige Dateien:
 | app/server.mjs | Dienste, HTTP-Routen und Timer verbinden |
 | app/abnahme.mjs | Ausgangs- und Abschlusspr체fung |
 
-Die mitgelieferten Modultests laufen mit Node.js ohne zus채tzliche npm-Abh채ngigkeiten:
-
-~~~bash
-node --test tests/labor.test.mjs
-~~~
-
-Der neue vollst채ndige Docker-/Verdaccio-Durchlauf ist auf dem Vorf체hrrechner zu pr체fen. In der Entwicklungsumgebung steht kein Docker-Dienst zur Verf체gung. Details in TESTBERICHT.md.
